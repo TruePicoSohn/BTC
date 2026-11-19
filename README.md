@@ -8,6 +8,8 @@ Lesen: `python3 lesen.py binance/XAUUSDT_perp_ticks/2026-11-10.parquet` bzw. `fr
 | `binance/BTCUSDT_spot_ticks/` | BTCUSDT Spot, jeder Trade (aggTrades) mit Aggressor-Seite | 2026-03-01 – 2026-11-17 | data.binance.vision |
 | `binance/XAUUSDT_perp_ticks/` | Gold-Perpetual XAUUSDT | 2025-12-11 – 2026-11-18 | data.binance.vision |
 | `binance/XAGUSDT_perp_ticks/` | Silber-Perpetual XAGUSDT | 2026-01-07 – 2026-11-18 | data.binance.vision |
+| `binance/XPTUSDT_perp_ticks/` | Platin-Perpetual XPTUSDT | 2026-01 – 2026-11-18 | data.binance.vision |
+| `binance/EURUSDT_spot_ticks/` | EUR/USDT Spot (Ersatz für EURUSD) | 2025-12-01 – 2026-11-18 | data.binance.vision |
 | `binance/BTCUSDT_1m_klines/` | BTCUSDT 1-Minuten-Kerzen (Original-Zips von Binance) | 2019-01 – 2026-10 | data.binance.vision |
 
 Je Tag eine Datei (UTC-Tag), alle unter 20 MB.
