@@ -11,5 +11,6 @@ Lesen: `python3 lesen.py binance/XAUUSDT_perp_ticks/2026-11-10.parquet` bzw. `fr
 | `binance/XPTUSDT_perp_ticks/` | Platin-Perpetual XPTUSDT | 2026-01 – 2026-11-18 | data.binance.vision |
 | `binance/EURUSDT_spot_ticks/` | EUR/USDT Spot (Ersatz für EURUSD) | 2025-12-01 – 2026-11-18 | data.binance.vision |
 | `binance/BTCUSDT_1m_klines/` | BTCUSDT 1-Minuten-Kerzen (Original-Zips von Binance) | 2019-01 – 2026-10 | data.binance.vision |
+| `tardis/XAUUSDT/` | Orderbuch Gold-Perpetual: 25 Stufen je Änderung (`book_snapshot_25`) + beste Quotes (`quotes`), Original-CSV von Tardis.dev | jeweils 1. des Monats 01–11/2026 | datasets.tardis.dev (kostenlose Tage) |
 
 Je Tag eine Datei (UTC-Tag), alle unter 20 MB.
