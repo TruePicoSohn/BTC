@@ -10,6 +10,7 @@ Lesen: `python3 lesen.py binance/XAUUSDT_perp_ticks/2026-11-10.parquet` bzw. `fr
 | `binance/XAGUSDT_perp_ticks/` | Silber-Perpetual XAGUSDT | 2026-01-07 – 2026-11-18 | data.binance.vision |
 | `binance/XPTUSDT_perp_ticks/` | Platin-Perpetual XPTUSDT | 2026-01 – 2026-11-18 | data.binance.vision |
 | `binance/EURUSDT_spot_ticks/` | EUR/USDT Spot (Ersatz für EURUSD) | 2025-12-01 – 2026-11-18 | data.binance.vision |
+| `binance/ETHUSDT_1m_klines/` | ETHUSDT 1-Minuten-Kerzen (Original-Zips von Binance, SHA256 gegen die .CHECKSUM-Dateien geprueft; Binance-1m = Kerzen aus Ticks, an BTC geprueft) | 2017-11 – 2026-10 | data.binance.vision |
 | `binance/BTCUSDT_1m_klines/` | BTCUSDT 1-Minuten-Kerzen (Original-Zips von Binance) | 2019-01 – 2026-10 | data.binance.vision |
 | `tardis/XAUUSDT/` | Orderbuch Gold-Perpetual: 25 Stufen je Änderung (`book_snapshot_25`) + beste Quotes (`quotes`), Original-CSV von Tardis.dev | jeweils 1. des Monats 01–11/2026 | datasets.tardis.dev (kostenlose Tage) |
 | `histdata/NAS100_1m/` | Nasdaq-100 (CFD-Kurs, Bid/Ask-Mitte) 1-Minuten-OHLC, Index = UTC, Spalten o h l c, sp = Median-Spread, n = Ticks; Ersatz für MNQ (Korrelation 1-Min-Renditen 0,92 mit echtem MNQ 09/2025–09/2026) | 2020-01 – 2026-10 | HistData-Ticks, gebaut mit `chat-trading/backtest/nacht/r560_nq_minuten.py` |
